@@ -1,4 +1,4 @@
-# Hi, I'm S. Sadiya 👋
+# Hi, I'm S. SADIYA 👋
 
 🎓 Final Year B.Tech Student in Computer Science & Engineering (Artificial Intelligence)
 
@@ -44,8 +44,13 @@
 
 ## 📂 Projects
 
-### 🧮 Simple Calculator App
-A basic calculator built using Python to perform arithmetic operations.
+### Tic-Tac-Toe Game
+✔️ Responsive web application built with HTML, CSS & JavaScript.
+
+🔹 Winner & Draw Detection  
+🔹 Restart & New Game  
+🔹 Mobile Friendly UI  
+
 
 ### 🤖 Interview Question Generator
 A mini project that generates interview questions using Python and AI concepts.
